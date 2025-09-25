@@ -1,0 +1,1 @@
+package com.cantilever.library.repository; import com.cantilever.library.model.Book; import org.springframework.data.jpa.repository.JpaRepository; public interface BookRepository extends JpaRepository<Book,Long>{}

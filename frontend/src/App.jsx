@@ -1,0 +1,1 @@
+import React from 'react'; import Books from './pages/Books'; export default function App(){ return <div style={{padding:20,fontFamily:'sans-serif'}}><h1>Library Management</h1><Books/></div> }
